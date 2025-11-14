@@ -1,0 +1,32 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "This is Buzzed. An App that will help us to track drinks on those crazy nights.",
+  "keywords": [
+    "Drinks",
+    "Buzzed",
+    "Tracker"
+  ],
+  "homepage": "https://github.com/ErickTrujilloOsorio/Buzzed#readme",
+  "bugs": {
+    "url": "https://github.com/ErickTrujilloOsorio/Buzzed/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ErickTrujilloOsorio/Buzzed.git"
+  },
+  "license": "MIT",
+  "author": "Erick Trujillo",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "17.2.3",
+    "express": "5.1.0",
+    "pg": "8.16.3",
+    "pg-hstore": "2.3.4",
+    "sequelize": "6.37.7"
+  }
+}
